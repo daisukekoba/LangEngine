@@ -18,11 +18,11 @@
 program        = "{" { expression ";" } "}" ;
 expression     = assignment | additive ;
 assignment     = identifier ( "=" | "+=" | "-=" | "*=" | "%=" ) additive ;
-additive       = multiplicative { ( "+"  | "-" ) multiplicative } ;
+additive       = multiplicative { ( "+" | "-" ) multiplicative } ;
 multiplicative = unary { ( "*" | "/" | "%" ) unary } ;
-unary          = ( [ "+" | "-" ] primary ) | ( [ "++" | "--" ] identifier ) | postfix
+unary          = ( [ "+" | "-" ] primary ) | ( [ "++" | "--" ] identifier ) | postfix ;
 postfix        = identifier [ "++" | "--" ] ;
-primary        = number | identifier | ( "(" additive ")" );
+primary        = number | identifier | ( "(" additive ")" ) ;
 number         = digit { digit } ;
 identifier     = letter { letter | digit } ;
 digit          = "0" | "1" | ... | "9" ;
