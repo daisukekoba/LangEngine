@@ -2,8 +2,6 @@
 
 namespace LangEngine.Parser
 {
-    using TokenType = Token.TokenType;
-
     internal class Parser
     {
         private List<Token> _tokens;

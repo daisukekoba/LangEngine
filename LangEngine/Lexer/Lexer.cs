@@ -2,8 +2,6 @@
 
 namespace LangEngine.Lexer
 {
-    using TokenType = Token.TokenType;
-
     internal class Lexer
     {
         private string _source;

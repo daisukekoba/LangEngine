@@ -3,8 +3,6 @@ using LangEngine.Parser;
 
 namespace LangEngine.Interpreter
 {
-    using TokenType = Token.TokenType;
-
     internal class Interpreter
     {
         public Dictionary<string, int> Symbols { get; }

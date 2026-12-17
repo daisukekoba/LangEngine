@@ -3,8 +3,6 @@ using LangEngine.Parser;
 
 namespace LangEngine.Analyzer
 {
-    using TokenType = Token.TokenType;
-
     internal class Analyzer
     {
         private ProgramNode _node;
